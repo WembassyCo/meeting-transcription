@@ -1,0 +1,9 @@
+version: '3.8'
+services:
+  transcription:
+    build: .
+    ports:
+      - "8013:8000"
+    volumes:
+      - ./uploads:/app/uploads
+    restart: unless-stopped
